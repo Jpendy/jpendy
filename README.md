@@ -15,6 +15,12 @@ I design for safety by default: contract gates in CI, fail-closed permissions, a
 
 I wrote a guardrail kit that every site I build is moving onto: check scripts, lint rules, Claude Code hooks and a review step, backed by 225 tests. A change that breaks a rule doesn't get committed, whether a person or an agent wrote it.
 
+## Stack
+
+**Backend:** Go, Node.js, GraphQL (Apollo, gqlgen), gRPC, PostgreSQL<br>
+**Frontend:** React, Next.js, TypeScript, TanStack Query<br>
+**Infra and quality:** AWS (Cognito), Terraform, Docker, Bazel, Playwright
+
 ## Find me
 
 [LinkedIn](https://linkedin.com/in/jake-pendergraft) · [Pendergraft Software](https://pendergraftsoftware.com)
